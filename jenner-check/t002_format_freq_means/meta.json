@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_format_freq_means",
+  "source_file": "ILE sas.sas",
+  "source_blob_sha": "e6579158255e66b554c70fb974ae7c040dd029c3",
+  "source_commit": "798a35e5b70f08734d2fa4d2c3d4b576d82c8953",
+  "notes": "PROC FORMAT (6 value lists verbatim from source) applied to a mock merged_ILEfinal sample, then PROC FREQ (RIDAGEYR, DBD900final, demographics by DBD900final) and PROC MEANS (age/BMI/LDL/HDL by DBD900final) exactly as in the source script."
+}

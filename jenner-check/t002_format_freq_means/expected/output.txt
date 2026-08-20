@@ -1,0 +1,146 @@
+
+  Obs   SEQN  RIDAGEYR  LBDHDD  BMXBMI  RIAGENDR                             RIDRETH1                            DMDHREDU            INDHHIN2  LBDLDL  DIQ010      DIQ160  DBD900final
+    1  83732        62      47    27.8      Male                   Non-Hispanic White           Some College or AA degree   $100,000 and Over     127      No          No           No
+    2  83734        78      44    28.6      Male                   Non-Hispanic White           College Graduate or above   $100,000 and Over     127      No          No           No
+    3  83737        72      38    34.7      Male  Other Race - Including Multi-Racial           College Graduate or above  $55,000 to $99,999     137      No  Borderline           No
+    4  83740        68      33    31.2      Male                       Other Hispanic                        9-11th Grade  $25,000 to $54,999     147     Yes         Yes           No
+    5  83733        53      28    30.8      Male                   Non-Hispanic White  High School Grad/GED or Equivalent  $25,000 to $54,999     174      No          No          Yes
+    6  83735        56      40    42.4    Female                   Non-Hispanic Black           Some College or AA degree  $55,000 to $99,999      95     Yes         Yes          Yes
+    7  83736        42      65    20.3    Female                   Non-Hispanic Black                 Less Than 9th Grade     $ 0 to $ 24,999      61      No          No          Yes
+    8  83738        22      55    22.9    Female                   Non-Hispanic White           Some College or AA degree  $55,000 to $99,999      74      No          No          Yes
+    9  83739        32      50    25.1    Female                     Mexican American  High School Grad/GED or Equivalent   $100,000 and Over     106      No          No          Yes
+   10  83741        45      60    19.8    Female  Other Race - Including Multi-Racial           College Graduate or above   $100,000 and Over      76      No          No          Yes
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+RIDAGEYR    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+22                  1     10.00            1        10.00
+32                  1     10.00            2        20.00
+42                  1     10.00            3        30.00
+45                  1     10.00            4        40.00
+53                  1     10.00            5        50.00
+56                  1     10.00            6        60.00
+62                  1     10.00            7        70.00
+68                  1     10.00            8        80.00
+72                  1     10.00            9        90.00
+78                  1     10.00           10       100.00
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+DBD900final    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+No                     4     40.00            4        40.00
+Yes                    6     60.00           10       100.00
+---------------------------------------------------- DBD900final=0 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           Mean     Std Dev
+ -----------------------------------
+ RIDAGEYR          70.00        6.73
+ BMXBMI            30.58        3.11
+ LBDLDL           134.50        9.57
+ LBDHDD            40.50        6.24
+ -----------------------------------
+
+
+---------------------------------------------------- DBD900final=1 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        Mean     Std Dev
+ --------------------------------
+ RIDAGEYR       41.67       12.85
+ BMXBMI         26.88        8.59
+ LBDLDL         97.67       40.69
+ LBDHDD         49.67       13.66
+ --------------------------------
+
+                                                   The FREQ Procedure
+
+---------------------------------------------------- DBD900final=0 -----------------------------------------------------
+
+                                      Cumulative    Cumulative
+RIAGENDR    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Male                4    100.00            4       100.00
+
+                                                                 Cumulative    Cumulative
+RIDRETH1                               Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------
+Other Hispanic                                 1     25.00            1        25.00
+Non-Hispanic White                             2     50.00            3        75.00
+Other Race - Including Multi-Racial            1     25.00            4       100.00
+
+                                                       Cumulative    Cumulative
+DMDHREDU                     Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------
+9-11th Grade                         1     25.00            1        25.00
+Some College or AA degree            1     25.00            2        50.00
+College Graduate or above            2     50.00            4       100.00
+
+                                                Cumulative    Cumulative
+INDHHIN2              Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+$25,000 to $54,999            1     25.00            1        25.00
+$55,000 to $99,999            1     25.00            2        50.00
+$100,000 and Over             2     50.00            4       100.00
+
+                                    Cumulative    Cumulative
+DIQ010    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Yes               1     25.00            1        25.00
+No                3     75.00            4       100.00
+
+                                        Cumulative    Cumulative
+DIQ160        Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Yes                   1     25.00            1        25.00
+No                    2     50.00            3        75.00
+Borderline            1     25.00            4       100.00
+
+---------------------------------------------------- DBD900final=1 -----------------------------------------------------
+
+                                      Cumulative    Cumulative
+RIAGENDR    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Male                1     16.67            1        16.67
+Female              5     83.33            6       100.00
+
+                                                                 Cumulative    Cumulative
+RIDRETH1                               Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------
+Mexican American                               1     16.67            1        16.67
+Non-Hispanic White                             2     33.33            3        50.00
+Non-Hispanic Black                             2     33.33            5        83.33
+Other Race - Including Multi-Racial            1     16.67            6       100.00
+
+                                                                Cumulative    Cumulative
+DMDHREDU                              Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------------------
+Less Than 9th Grade                           1     16.67            1        16.67
+High School Grad/GED or Equivalent            2     33.33            3        50.00
+Some College or AA degree                     2     33.33            5        83.33
+College Graduate or above                     1     16.67            6       100.00
+
+                                                Cumulative    Cumulative
+INDHHIN2              Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+$ 0 to $ 24,999               1     16.67            1        16.67
+$25,000 to $54,999            1     16.67            2        33.33
+$55,000 to $99,999            2     33.33            4        66.67
+$100,000 and Over             2     33.33            6       100.00
+
+                                    Cumulative    Cumulative
+DIQ010    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Yes               1     16.67            1        16.67
+No                5     83.33            6       100.00
+
+                                    Cumulative    Cumulative
+DIQ160    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Yes               1     16.67            1        16.67
+No                5     83.33            6       100.00

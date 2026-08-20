@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ldl_derive_merge",
+  "source_file": "ILE sas.sas",
+  "source_blob_sha": "e6579158255e66b554c70fb974ae7c040dd029c3",
+  "source_commit": "798a35e5b70f08734d2fa4d2c3d4b576d82c8953",
+  "notes": "LDL derivation (Friedewald formula) + merge of ile.nhanes2016 (mock, external libname substitution) with the repo's DBQ_I extract (mock, same shape) + DBD900 -> DBD900final recode, sorted/merged by SEQN."
+}

@@ -1,0 +1,103 @@
+       The GLM Procedure       
+    Class Level Information    
+
+Class          Levels  Values  
+-----------  --------  --------
+DBD900final         2  No Yes  
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+                            The GLM Procedure                             
+                        Dependent Variable: lbdldl                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      1529.34444   1529.34444      1.30    0.2750
+Error                  13     15305.05556   1177.31197                    
+Corrected Total        14     16834.40000                                 
+
+R-Square  Coeff Var   Root MSE  LBDLDL Mean
+--------  ---------  ---------  -----------
+0.090846   28.88214  34.311980   118.800000
+
+Source             DF   Type I SS  Mean Square   F Value    Pr > F
+-----------  --------  ----------  -----------  --------  --------
+DBD900final         1  1529.34444   1529.34444      1.30    0.2750
+
+Source             DF  Type III SS  Mean Square   F Value    Pr > F
+-----------  --------  -----------  -----------  --------  --------
+DBD900final         1   1529.34444   1529.34444      1.30    0.2750
+
+                                      Parameter Estimates                                       
+
+Parameter         Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits           
+---------------  ---------  --------------  --------  --------  ---------------------  ---------
+Intercept        131.16667        14.00781      9.36    <.0001              100.90464  161.42869
+DBD900final Yes  -20.61111        18.08400     -1.14    0.2750              -59.67922   18.45700
+
+             Least Squares Means for DBD900final              
+
+DBD900final  LBDLDL LSMEAN  Standard Error  Lower CL  Upper CL
+-----------  -------------  --------------  --------  --------
+No                131.1667         14.0078  100.9046  161.4287
+Yes               110.5556         11.4373   85.8467  135.2644
+
+                                                       The GLM Procedure                                                        
+                                                    Class Level Information                                                     
+
+Class          Levels  Values                                                                                                   
+-----------  --------  ---------------------------------------------------------------------------------------------------------
+DBD900final         2  No Yes                                                                                                   
+RIAGENDR            2  Female Male                                                                                              
+RIDRETH1            5  Mexican American Non-Hispanic Black Non-Hispanic White Other Hispanic Other Race - Including Multi-Racial
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+                            The GLM Procedure                             
+                        Dependent Variable: lbdldl                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   9     16192.54090   1799.17121     14.02    0.0048
+Error                   5       641.85910    128.37182                    
+Corrected Total        14     16834.40000                                 
+
+R-Square  Coeff Var   Root MSE  LBDLDL Mean
+--------  ---------  ---------  -----------
+0.961872    9.53715  11.330129   118.800000
+
+Source             DF    Type I SS  Mean Square   F Value    Pr > F
+-----------  --------  -----------  -----------  --------  --------
+DBD900final         1   1529.34444   1529.34444     11.91    0.0182
+RIDAGEYR            1   2625.55110   2625.55110     20.45    0.0063
+LBDHDD              1  10206.45642  10206.45642     79.51    0.0003
+BMXBMI              1    579.82301    579.82301      4.52    0.0869
+RIAGENDR            1     55.06231     55.06231      0.43    0.5414
+RIDRETH1            4   1196.30361    299.07590      2.33    0.1893
+
+Source             DF  Type III SS  Mean Square   F Value    Pr > F
+-----------  --------  -----------  -----------  --------  --------
+DBD900final         1    109.08957    109.08957      0.85    0.3989
+RIDAGEYR            1    242.87110    242.87110      1.89    0.2274
+LBDHDD              1   4128.65190   4128.65190     32.16    0.0024
+BMXBMI              1    919.79644    919.79644      7.17    0.0440
+RIAGENDR            1     91.44435     91.44435      0.71    0.4372
+RIDRETH1            4   1196.30361    299.07590      2.33    0.1893
+
+                                                     Parameter Estimates                                                     
+
+Parameter                                      Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits           
+--------------------------------------------  ---------  --------------  --------  --------  ---------------------  ---------
+Intercept                                     358.47699        59.51986      6.02    0.0018              205.47633  511.47765
+DBD900final Yes                                -9.46518        10.26768     -0.92    0.3989              -35.85909   16.92872
+RIDAGEYR                                        0.44460         0.32323      1.38    0.2274               -0.38630    1.27550
+LBDHDD                                         -3.64998         0.64361     -5.67    0.0024               -5.30442   -1.99553
+BMXBMI                                         -2.70178         1.00934     -2.68    0.0440               -5.29637   -0.10718
+RIAGENDR Male                                   7.02922         8.32844      0.84    0.4372              -14.37972   28.43816
+RIDRETH1 Non-Hispanic Black                   -13.93297        11.96844     -1.16    0.2969              -44.69881   16.83288
+RIDRETH1 Non-Hispanic White                   -24.56520        11.86222     -2.07    0.0931              -55.05801    5.92761
+RIDRETH1 Other Hispanic                       -43.99435        17.31303     -2.54    0.0518              -88.49892    0.51021
+RIDRETH1 Other Race - Including Multi-Racial  -31.30679        11.92091     -2.63    0.0467              -61.95048   -0.66311
+
